@@ -1,9 +1,11 @@
 
-# Created by `pipx` on 2022-06-30 13:01:48
+# Created by `pipx` on 2024-09-28 12:32:46
 export PATH="$PATH:/Users/christian/.local/bin"
 
-# Added by LM Studio CLI (lms)
-export PATH="$PATH:/Users/christian/.lmstudio/bin"
-# End of LM Studio CLI section
-
-alias config='/usr/bin/git --git-dir=/Users/christian/.cfg/ --work-tree=/Users/christian'
+# pnpm
+export PNPM_HOME="/Users/christian/Library/pnpm"
+case ":$PATH:" in
+  *":$PNPM_HOME:"*) ;;
+  *) export PATH="$PNPM_HOME:$PATH" ;;
+esac
+# pnpm end
