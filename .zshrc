@@ -60,6 +60,11 @@ bindkey '^I' complete-word
 #bindkey -M menuselect '^[[A' up-line-or-history
 #bindkey -M menuselect '^[[B' down-line-or-history
 
+# After completing a word, insert a trailing space if appropriate.
+zstyle ':completion:*' squeeze-slashes true
+zstyle ':completion:*' insert-unambiguous true
+zstyle ':completion:*' add-space true
+
 # --------------------------------------------------
 # Prompt (zsh-native formatting)
 # --------------------------------------------------
